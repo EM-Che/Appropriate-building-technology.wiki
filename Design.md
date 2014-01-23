@@ -13,4 +13,4 @@
 *  ----------------promise + fulfill 
 *  ----------------can be appreciated with continuous use, presence.
 *  ----------------trendy
-*  ----------------cute, pleasurable fun
+*  ----------------pleasurable fun
