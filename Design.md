@@ -1,6 +1,5 @@
 * meta
 * zine
-
 * DIY
 * art design schematic drawing
 * image + style
