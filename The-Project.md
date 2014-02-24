@@ -1,3 +1,12 @@
+House scale freedom and utilities.
+Can be in many different environments and living spaces, or for those in the lack of living space at all.
+
+Concepts which replicate themselves QUICKLY,
+includes
+mushrooms
+wormery
+kombucha
+spirulina algae
 
 Tea: A tea plant can grow from cuttings, meaning after a few years you will have more to give away which make more, etc...
 Sugar: Sugar cane is the same way!
