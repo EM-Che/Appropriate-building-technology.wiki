@@ -22,4 +22,9 @@ Marijuana: This is what people want to grow, not the same thing as hemp.
 Bread: Comes in plenty from bakeries, they usually make too much of it. Other food stores also need to throw away prodsuct past expiration.
 Animals will have to feed generally a supplement, or not if you let them free range. Rabbits and chickens wondeful composting animals :)
 
+1. Respect the Earth. Sort of, a change.
+2. No exchange guided by money. May be some redistribution of, land only.
+3. Accessibility :)
+4. Horizontal development, guided by abundance. Community, family, friends, waste stream, freecycle...
+
 
