@@ -1,0 +1,1 @@
+What i do for food, fyi living free here, is a food pantry once a month and a community meal once a day; that's the winter otherwise grow it all. easy.
