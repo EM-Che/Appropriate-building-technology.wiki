@@ -4,7 +4,7 @@ Greetings from the hive. These are how links and everything is going to work and
 
 Welcome to the hive. <br/>
 No control but.... power clearance? #Beeslol <br/>
-get to the bottom, start reading up.... learn.... <br/>
+get to the bottom, start reading.... learn.... <br/>
 Opalt-vocation: https://github.com/EM-Che/Appropriate-building-technology/blob/master/Alternative%20Vocation <br/>
 This: http://pastebin.com/ywLNWdNZ <br/>
 Here: http://twitter.com/eddiemill <br/>
