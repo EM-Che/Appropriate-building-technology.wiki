@@ -32,7 +32,7 @@ Attend calling. Lexi.
 Healing. <br/>
 Doctors heal.
 
-Discuss this video: http://www.reddit.com/r/CGPGrey/comments/2dfh5v/humans_need_not_apply/ <br/>
+Discuss this video: https://www.youtube.com/watch?v=7Pq-S557XQU <br/>
 http://www.CGPGrey.com/
 
 Have more fun if you deal with the folks feel 'em you know. <br/>
