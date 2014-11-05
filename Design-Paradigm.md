@@ -33,7 +33,7 @@ Healing. <br/>
 Doctors heal.
 
 Discuss this video: https://www.youtube.com/watch?v=7Pq-S557XQU <br/>
-http://www.reddit.com/r/CGPGrey/comments/2dfh5v/ humans_need_not_apply/
+http://www.reddit.com/r/CGPGrey/comments/2dfh5v/humans_need_not_apply/
 
 Have more fun if you deal with the folks feel 'em you know. <br/>
 Everyone has a role.
