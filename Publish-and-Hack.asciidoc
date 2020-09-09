@@ -4,7 +4,7 @@ Hackerspaces in different areas of the world are ideal for spreading our subvers
 
 Hack: to repurpose the dominant environment in order to make it more accessible to all participants. Wikileaks, in this way was just hacking. 
 
-http://hackerspaces.org/wiki/
+https://wiki.hackerspaces.org/
 
 Known ones Eddie's been to which fit this description:
 Sudo Room, Oakland.
